@@ -1,0 +1,962 @@
+{
+  "ok": true,
+  "frames_root": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames",
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "idle",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\idle\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13402,
+          "bbox": [
+            38,
+            5,
+            154,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\idle\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13438,
+          "bbox": [
+            38,
+            5,
+            153,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\idle\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13308,
+          "bbox": [
+            37,
+            5,
+            154,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\idle\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13318,
+          "bbox": [
+            38,
+            5,
+            153,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\idle\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13333,
+          "bbox": [
+            38,
+            5,
+            153,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\idle\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13406,
+          "bbox": [
+            38,
+            5,
+            154,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-right\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16725,
+          "bbox": [
+            21,
+            6,
+            174,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-right\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16688,
+          "bbox": [
+            10,
+            13,
+            186,
+            195
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-right\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16525,
+          "bbox": [
+            21,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-right\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19252,
+          "bbox": [
+            17,
+            5,
+            180,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-right\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15057,
+          "bbox": [
+            18,
+            5,
+            177,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-right\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17372,
+          "bbox": [
+            13,
+            6,
+            183,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1
+        },
+        {
+          "index": 6,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-right\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17308,
+          "bbox": [
+            21,
+            5,
+            172,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 7,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-right\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15756,
+          "bbox": [
+            28,
+            6,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 2
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-left\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15168,
+          "bbox": [
+            22,
+            6,
+            163,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 2
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-left\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14849,
+          "bbox": [
+            15,
+            5,
+            172,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-left\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15433,
+          "bbox": [
+            19,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 3
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-left\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14205,
+          "bbox": [
+            19,
+            6,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 3
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-left\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14378,
+          "bbox": [
+            22,
+            6,
+            165,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 4
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-left\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15817,
+          "bbox": [
+            17,
+            5,
+            171,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 6,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-left\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14156,
+          "bbox": [
+            22,
+            5,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 4
+        },
+        {
+          "index": 7,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running-left\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13887,
+          "bbox": [
+            26,
+            6,
+            162,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 4
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "expected_frames": 4,
+      "actual_frames": 4,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\waving\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12743,
+          "bbox": [
+            37,
+            5,
+            153,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\waving\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13796,
+          "bbox": [
+            24,
+            5,
+            169,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\waving\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13846,
+          "bbox": [
+            22,
+            6,
+            169,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\waving\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12586,
+          "bbox": [
+            39,
+            5,
+            154,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\jumping\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18896,
+          "bbox": [
+            7,
+            5,
+            184,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\jumping\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14937,
+          "bbox": [
+            32,
+            5,
+            163,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\jumping\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18034,
+          "bbox": [
+            10,
+            6,
+            181,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\jumping\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18061,
+          "bbox": [
+            14,
+            6,
+            179,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\jumping\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18883,
+          "bbox": [
+            7,
+            5,
+            184,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\failed\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17105,
+          "bbox": [
+            12,
+            6,
+            184,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\failed\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16499,
+          "bbox": [
+            13,
+            6,
+            181,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\failed\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21668,
+          "bbox": [
+            9,
+            5,
+            185,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 3
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\failed\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15879,
+          "bbox": [
+            26,
+            6,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\failed\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19639,
+          "bbox": [
+            20,
+            6,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\failed\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15298,
+          "bbox": [
+            34,
+            5,
+            156,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 10
+        },
+        {
+          "index": 6,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\failed\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 19829,
+          "bbox": [
+            5,
+            8,
+            184,
+            199
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 2
+        },
+        {
+          "index": 7,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\failed\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16543,
+          "bbox": [
+            26,
+            6,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\waiting\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12979,
+          "bbox": [
+            43,
+            5,
+            149,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\waiting\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12747,
+          "bbox": [
+            44,
+            5,
+            149,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\waiting\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13842,
+          "bbox": [
+            24,
+            6,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\waiting\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12348,
+          "bbox": [
+            45,
+            6,
+            147,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\waiting\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12580,
+          "bbox": [
+            43,
+            5,
+            149,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\waiting\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13586,
+          "bbox": [
+            26,
+            6,
+            166,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 2
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13109,
+          "bbox": [
+            36,
+            6,
+            157,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12950,
+          "bbox": [
+            37,
+            5,
+            155,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 6
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12934,
+          "bbox": [
+            37,
+            5,
+            155,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12863,
+          "bbox": [
+            39,
+            5,
+            152,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12508,
+          "bbox": [
+            37,
+            6,
+            155,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\running\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13536,
+          "bbox": [
+            41,
+            5,
+            153,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 3
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\review\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14796,
+          "bbox": [
+            30,
+            5,
+            163,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\review\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15915,
+          "bbox": [
+            21,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 4
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\review\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14340,
+          "bbox": [
+            9,
+            5,
+            185,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\review\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10795,
+          "bbox": [
+            5,
+            27,
+            187,
+            181
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 1
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\review\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13919,
+          "bbox": [
+            18,
+            5,
+            176,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Administrator\\.codex\\.chatgpt-projects\\g-p-6a5de47c376c8191809f8c6b8169d8c7\\output\\hatch-pet\\jerry\\frames\\review\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13240,
+          "bbox": [
+            19,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 0
+        }
+      ]
+    }
+  ]
+}

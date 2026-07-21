@@ -1,0 +1,49 @@
+{
+  "pet_id": "jerry",
+  "display_name": "Jerry",
+  "completed_at": "2026-07-21T03:08:13.3727574Z",
+  "generation_mode": "built-in image_gen via the imagegen skill",
+  "prompt_set": [
+    "canonical full-body cowboy Jerry base",
+    "idle blink and breathing",
+    "running-right gait",
+    "native running-left gait",
+    "waving",
+    "jumping",
+    "failed or blocked reaction",
+    "waiting for user input",
+    "stationary active work",
+    "hat-off curtain-call bow with the opposite arm presenting"
+  ],
+  "atlas": {
+    "version": 2,
+    "columns": 8,
+    "rows": 9,
+    "cell_width": 192,
+    "cell_height": 208,
+    "width": 1536,
+    "height": 1872,
+    "format": "WEBP",
+    "mode": "RGBA"
+  },
+  "frame_counts": {
+    "idle": 6,
+    "running-right": 8,
+    "running-left": 8,
+    "waving": 4,
+    "jumping": 5,
+    "failed": 8,
+    "waiting": 6,
+    "running": 6,
+    "review": 6
+  },
+  "repairs": [
+    "Regenerated running-left natively after the mirrored draft created detached fragments.",
+    "Applied edge-only chroma despill and removed detached components smaller than 12 pixels."
+  ],
+  "technical_validation": "pass",
+  "visual_qa": "pass",
+  "visual_qa_note": "All nine rows are clean and consistent, with intact silhouette details and props, correct state motion, and a readable hat-off curtain-call bow.",
+  "installed_package": "C:\\Users\\Administrator\\.codex\\pets\\jerry",
+  "installed_validation": "pass"
+}
